@@ -6,7 +6,7 @@ Phần mềm đọc văn bản & clone giọng tiếng Việt, chạy offline tr
 
 **[Tải ROBIS-Voice-Setup-1.0.0.exe](https://github.com/robismedia01-code/robis-voice-releases/releases/download/v1.0.0/ROBIS-Voice-Setup-1.0.0.exe)**
 
-Phiên bản mới nhất: **1.0.2** — sau khi cài, app tự cập nhật lên bản mới nhất khi có Internet.
+Phiên bản mới nhất: **1.0.3** — sau khi cài, app tự cập nhật lên bản mới nhất khi có Internet.
 
 ### Cài đặt
 1. Bấm đúp file vừa tải.
